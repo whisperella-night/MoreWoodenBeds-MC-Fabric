@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "more-wooden-beds",
+	"version": "${version}",
+	"name": "More Wooden Beds",
+	"description": "Tired of the old oak beds in Minecraft? Well look no further, as this mod aims to add in more wooden variants for the bed item. (May expand to modded woods in the future.)",
+	"authors": [
+		"Whisperella"
+	],
+	"contact": {
+		"homepage": "",
+		"sources": ""
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/more-wooden-beds/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"whisperella.morewoodenbeds.MoreWoodenBeds"
+		],
+		"client": [
+			"whisperella.morewoodenbeds.client.MoreWoodenBedsClient"
+		],
+		"fabric-datagen": [
+			"whisperella.morewoodenbeds.client.MoreWoodenBedsDataGenerator"
+		]
+	},
+	"mixins": [
+		"more-wooden-beds.mixins.json",
+		{
+			"config": "more-wooden-beds.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
